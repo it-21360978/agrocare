@@ -77,7 +77,7 @@ Gihan Serasinghe
 ## ☕ Want the Backend?
 If you are interested in the Flask Backend source code and Trained AI Models, please consider supporting the project!
 
-[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](buymeacoffee.com/Gihandev)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/Gihandev)
 
 Please contact me after the donation to receive the backend files.
 
